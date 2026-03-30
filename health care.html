@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MediCare+ Hospital</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="health care.css"/>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-4" href="#">MediCare<span>+</span></a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <i class="bi bi-list fs-3" style="color:var(--primary)"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav mx-auto gap-2">
+        <li class="nav-item"><a class="nav-link" href="#departments">Departments</a></li>
+        <li class="nav-item"><a class="nav-link" href="#doctors">Doctors</a></li>
+        <li class="nav-item"><a class="nav-link" href="#appointment">Appointment</a></li>
+      </ul>
+      <button class="btn-appt" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">
+        Book Now
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <h1>Advanced Care for a<br><span>Healthier</span> Tomorrow</h1>
+        <p class="mt-3 mb-4">World-class specialists, compassionate care, and modern technology — all in one place.</p>
+        <button class="btn-accent me-2" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">
+          <i class="bi bi-calendar-check me-1"></i> Book Appointment
+        </button>
+        <button class="btn btn-outline-light" onclick="document.getElementById('departments').scrollIntoView({behavior:'smooth'})">
+          Our Departments
+        </button>
+        <div class="row g-3 mt-3">
+          <div class="col-3"><div class="stat-box"><div class="stat-num">25K+</div><div class="stat-lbl">Patients</div></div></div>
+          <div class="col-3"><div class="stat-box"><div class="stat-num">180+</div><div class="stat-lbl">Doctors</div></div></div>
+          <div class="col-3"><div class="stat-box"><div class="stat-num">98%</div><div class="stat-lbl">Satisfaction</div></div></div>
+          <div class="col-3"><div class="stat-box"><div class="stat-num">24/7</div><div class="stat-lbl">Emergency</div></div></div>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center d-none d-lg-block">
+        <div style="font-size:8rem;">🏥</div>
+        <div class="mt-3 px-3 py-2 rounded-3 d-inline-block"
+             style="background:rgba(0,191,165,.15);border:1px solid rgba(0,191,165,.3);color:var(--accent);font-weight:700;font-size:.82rem;">
+          <i class="bi bi-shield-check-fill me-1"></i> JCI Accredited · ISO 9001 Certified
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DEPARTMENTS ===== -->
+<section id="departments" class="py-5">
+  <div class="container">
+    <div class="text-center mb-4">
+      <p style="color:var(--accent);font-size:.75rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;">Specialties</p>
+      <h2 style="font-family:'Playfair Display',serif;color:#1a2535;">Our Departments</h2>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-3">
+        <div class="dept-card"><div style="font-size:2rem;margin-bottom:.5rem;">❤️</div><h6>Cardiology</h6><p>Heart care & surgery</p></div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="dept-card"><div style="font-size:2rem;margin-bottom:.5rem;">🧠</div><h6>Neurology</h6><p>Brain & nerve disorders</p></div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="dept-card"><div style="font-size:2rem;margin-bottom:.5rem;">🦴</div><h6>Orthopedics</h6><p>Bone & joint care</p></div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="dept-card"><div style="font-size:2rem;margin-bottom:.5rem;">🍼</div><h6>Pediatrics</h6><p>Children's healthcare</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DOCTORS ===== -->
+<section id="doctors" class="py-5" style="background:#fff;">
+  <div class="container">
+    <div class="text-center mb-4">
+      <p style="color:var(--accent);font-size:.75rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;">Expert Team</p>
+      <h2 style="font-family:'Playfair Display',serif;color:#1a2535;">Meet Our Doctors</h2>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-lg-3">
+        <div class="doc-card">
+          <div class="doc-img" style="background:linear-gradient(145deg,#e8f4fd,#c8e6ff);">👨‍⚕️</div>
+          <div class="doc-body"><h6>Dr. James Carter</h6><div class="doc-spec">Cardiologist</div><small class="text-muted">18 yrs · ⭐ 4.9</small><button class="btn-book">Book</button></div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="doc-card">
+          <div class="doc-img" style="background:linear-gradient(145deg,#e8fdf5,#c8f5e8);">👩‍⚕️</div>
+          <div class="doc-body"><h6>Dr. Sarah Mitchell</h6><div class="doc-spec">Neurologist</div><small class="text-muted">14 yrs · ⭐ 4.8</small><button class="btn-book">Book</button></div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="doc-card">
+          <div class="doc-img" style="background:linear-gradient(145deg,#fff3e0,#ffe0b0);">👨‍⚕️</div>
+          <div class="doc-body"><h6>Dr. Robert Chen</h6><div class="doc-spec">Orthopedic</div><small class="text-muted">22 yrs · ⭐ 4.9</small><button class="btn-book">Book</button></div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="doc-card">
+          <div class="doc-img" style="background:linear-gradient(145deg,#fce4ec,#f8bbd0);">👩‍⚕️</div>
+          <div class="doc-body"><h6>Dr. Priya Sharma</h6><div class="doc-spec">Pediatrician</div><small class="text-muted">11 yrs · ⭐ 5.0</small><button class="btn-book">Book</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== APPOINTMENT FORM ===== -->
+<section id="appointment" class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-7">
+        <div class="form-wrap">
+          <h4 class="fw-bold mb-4" style="font-family:'Playfair Display',serif;color:#1a2535;">Book an Appointment</h4>
+          <div class="row g-3">
+            <div class="col-md-6"><input class="form-control" placeholder="First Name"/></div>
+            <div class="col-md-6"><input class="form-control" placeholder="Last Name"/></div>
+            <div class="col-md-6"><input class="form-control" type="tel" placeholder="Phone Number"/></div>
+            <div class="col-md-6"><input class="form-control" type="email" placeholder="Email Address"/></div>
+            <div class="col-md-6">
+              <select class="form-select">
+                <option>Select Department</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+                <option>Pediatrics</option>
+              </select>
+            </div>
+            <div class="col-md-6"><input class="form-control" type="date"/></div>
+            <div class="col-12"><textarea class="form-control" rows="3" placeholder="Describe your symptoms..."></textarea></div>
+            <div class="col-12"><button class="btn-submit"><i class="bi bi-calendar-check me-2"></i>Confirm Appointment</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EMERGENCY STRIP ===== -->
+<div class="emergency-strip">
+  <i class="bi bi-exclamation-triangle-fill me-2"></i>
+  Medical Emergency? Call 24/7 — <strong>+91 8431774106</strong>
+</div>
+
+<!-- ===== FOOTER ===== */-->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <div class="brand">MediCare<span>+</span></div>
+        <p class="mt-2 mb-0" style="font-size:.85rem;">Compassionate, world-class healthcare since 1998.</p>
+      </div>
+      <div class="col-md-3">
+        <p class="fw-bold text-white mb-2" style="font-size:.8rem;letter-spacing:1px;">QUICK LINKS</p>
+        <a href="#departments" class="d-block mb-1">Departments</a>
+        <a href="#doctors" class="d-block mb-1">Our Doctors</a>
+        <a href="#appointment" class="d-block">Book Appointment</a>
+      </div>
+      <div class="col-md-4">
+        <p class="fw-bold text-white mb-2" style="font-size:.8rem;letter-spacing:1px;">CONTACT</p>
+        <p class="mb-1"><i class="bi bi-telephone me-2" style="color:var(--accent)"></i>+91 9741651949</p>
+        <p class="mb-1"><i class="bi bi-envelope me-2" style="color:var(--accent)"></i>care@medicare-plus.com</p>
+        <p class="mb-0"><i class="bi bi-geo-alt me-2" style="color:var(--accent)"></i>2100 Medical Drive, CA</p>
+      </div>
+    </div>
+    <hr style="border-color:rgba(255,255,255,.1);margin-top:2rem;"/>
+    <p class="text-center mb-0" style="font-size:.78rem;">© 2025 MediCare+ Hospital. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
